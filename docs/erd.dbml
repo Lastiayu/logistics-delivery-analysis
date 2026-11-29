@@ -1,0 +1,89 @@
+// Olist delivery analysis: logical data model (7 tables)
+// Imported tables have no enforced keys. Relationships are logical and were verified with join checks (no orphan rows).
+// Not loaded: geolocation, order_payments.
+
+Table orders {
+  // 99,441 rows. 775 orders have no items (none delivered); 768 have no review.
+  // Timestamps are stored as text in SQLite.
+  order_id text [pk]
+  customer_id text
+  order_status text
+  order_purchase_timestamp text
+  order_approved_at text
+  order_delivered_carrier_date text
+  order_delivered_customer_date text
+  order_estimated_delivery_date text
+}
+
+Table customers {
+  // customer_id is created per order, so orders and customers are one to one.
+  // Repeat customers share customer_unique_id (96,096 distinct values).
+  customer_id text [pk]
+  customer_unique_id text
+  customer_zip_code_prefix integer
+  customer_city text
+  customer_state text
+}
+
+Table order_items {
+  // 112,650 rows; 1 to 21 items per order.
+  // Composite key: order_id + order_item_id.
+  order_id text
+  order_item_id integer
+  product_id text
+  seller_id text
+  shipping_limit_date text
+  price real
+  freight_value real
+
+  indexes {
+    (order_id, order_item_id) [pk]
+  }
+}
+
+Table order_reviews {
+  // 99,224 rows; 0 to 3 reviews per order.
+  // review_id is not unique and is not used as a key; order_id is the join key.
+  review_id text
+  order_id text
+  review_score integer
+  review_comment_title text
+  review_comment_message text
+  review_creation_date text
+  review_answer_timestamp text
+}
+
+Table products {
+  // 32,951 rows. 610 products have no category (and no name length, description length, or photo count).
+  // Spelling "lenght" follows the source dataset.
+  product_id text [pk]
+  product_category_name text
+  product_name_lenght integer
+  product_description_lenght integer
+  product_photos_qty integer
+  product_weight_g integer
+  product_length_cm integer
+  product_height_cm integer
+  product_width_cm integer
+}
+
+Table sellers {
+  // 3,095 rows; all sellers appear in order_items.
+  seller_id text [pk]
+  seller_zip_code_prefix integer
+  seller_city text
+  seller_state text
+}
+
+Table product_category_translation {
+  // 73 rows; two translations were added manually (pc_gamer, portateis_cozinha_e_preparadores_de_alimentos).
+  product_category_name text [pk]
+  product_category_name_english text
+}
+
+Ref: orders.customer_id - customers.customer_id
+Ref: order_items.order_id > orders.order_id
+Ref: order_items.product_id > products.product_id
+Ref: order_items.seller_id > sellers.seller_id
+Ref: order_reviews.order_id > orders.order_id
+Ref: products.product_category_name > product_category_translation.product_category_name
