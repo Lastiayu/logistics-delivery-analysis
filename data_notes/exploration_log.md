@@ -1,5 +1,3 @@
-Of course\! I’ve rewritten it in more natural, straightforward English. I kept all the original numbers, findings, and decisions the same, but made the wording less formal and more like something a fresh graduate would write in a data analyst project report.
-
 # Data Exploration Log
 
 Each row below shows what I checked in the data, what I found, and what I decided to do about it. The SQL queries used for these checks are available in `sql/01_data_exploration.sql`.
