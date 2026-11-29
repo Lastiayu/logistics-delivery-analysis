@@ -168,7 +168,7 @@ These are defined in `business_questions_and_kpis.md`. I calculate them in queri
 
 ## 8. About the ERD
 
-![ERD](../docs/erd.png)
+![ERD](../docs/ERD.png)
 
 Olist delivery analysis: logical data model (7 tables).
 
