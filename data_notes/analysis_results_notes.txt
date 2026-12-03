@@ -1,0 +1,250 @@
+# **Q1. Overall Delivery Performance**
+
+**Q1a. Overall Picture**
+
+| Metric                | Value  |
+| --------------------- | ------ |
+| Delivered Orders      | 96,470 |
+| Late Orders           | 6,534  |
+| Late Percentage       | 6.77%  |
+| On-Time Percentage    | 93.23% |
+| Average Delivery Days | 12.5   |
+
+**Q1b. Average Delay of Late Orders**
+
+| Metric                                | Value      |
+| ------------------------------------- | ---------- |
+| Average Delay Days (Late Orders Only) | 10.62 days |
+
+# **Q2. Late Rate by Customer State**
+
+| State | Orders | Late Orders | Late % | Avg. Delay (Days) | Sample Flag |
+| ----- | ------ | ----------- | ------ | ----------------- | ----------- |
+| AL    | 397    | 85          | 21.41% | 9.54              | Ranked      |
+| MA    | 717    | 125         | 17.43% | 10.50             | Ranked      |
+| SE    | 335    | 51          | 15.22% | 16.20             | Ranked      |
+| PI    | 476    | 66          | 13.87% | 13.35             | Ranked      |
+| CE    | 1,279  | 176         | 13.76% | 15.18             | Ranked      |
+| BA    | 3,256  | 396         | 12.16% | 12.02             | Ranked      |
+| RJ    | 12,350 | 1,495       | 12.11% | 13.52             | Ranked      |
+| PA    | 946    | 106         | 11.21% | 12.82             | Ranked      |
+| ES    | 1,995  | 214         | 10.73% | 11.30             | Ranked      |
+| PB    | 517    | 54          | 10.44% | 10.33             | Ranked      |
+| TO    | 274    | 27          | 9.85%  | 6.52              | Ranked      |
+| MS    | 701    | 68          | 9.70%  | 8.34              | Ranked      |
+| PE    | 1,593  | 153         | 9.60%  | 11.97             | Ranked      |
+| RN    | 474    | 44          | 9.28%  | 14.48             | Ranked      |
+| SC    | 3,546  | 291         | 8.21%  | 8.31              | Ranked      |
+| GO    | 1,957  | 128         | 6.54%  | 11.37             | Ranked      |
+| RS    | 5,344  | 325         | 6.08%  | 10.24             | Ranked      |
+| MT    | 886    | 53          | 5.98%  | 10.64             | Ranked      |
+| DF    | 2,080  | 118         | 5.67%  | 7.42              | Ranked      |
+| MG    | 11,354 | 519         | 4.57%  | 8.40              | Ranked      |
+| SP    | 40,494 | 1,820       | 4.49%  | 8.33              | Ranked      |
+| PR    | 4,923  | 199         | 4.04%  | 8.32              | Ranked      |
+| RO    | 243    | 7           | 2.88%  | 5.57              | Ranked      |
+| AM    | 145    | 4           | 2.76%  | 30.25             | Ranked      |
+| RR    | 41     | 5           | 12.20% | 36.40             | Low Sample  |
+| AC    | 80     | 3           | 3.75%  | 18.67             | Low Sample  |
+| AP    | 67     | 2           | 2.99%  | 72.50             | Low Sample  |
+
+# **Q3. Seller and Product Category Analysis**
+
+**Q3a. Sellers with the Highest Late Rate (At Least 50 Orders)**
+
+| Seller ID                        | Orders | Late Orders | Late % |
+| -------------------------------- | ------ | ----------- | ------ |
+| 54965bbe3e4f07ae045b90b0b8541f52 | 73     | 22          | 30.14% |
+| beadbee30901a7f61d031b6b686095ad | 64     | 15          | 23.44% |
+| a49928bcdf77c55c6d6e05e09a9b4ca5 | 96     | 21          | 21.88% |
+| 712e6ed8aa4aa1fa65dab41fed5737e4 | 77     | 16          | 20.78% |
+| 06a2c3af7b3aee5d69171b0e14f0ee87 | 389    | 74          | 19.02% |
+| ea566164622c6b439516ab18062c42cd | 50     | 9           | 18.00% |
+| 002100f778ceb8431b7a1020ff7ab48f | 50     | 9           | 18.00% |
+| cac4c8e7b1ca6252d8f20b2fc1a2e4af | 74     | 13          | 17.57% |
+| 6039e27294dc75811c0d8a39069f52c0 | 63     | 11          | 17.46% |
+| 88460e8ebdecbfecb5f9601833981930 | 246    | 42          | 17.07% |
+| 1ca7077d890b907f89be8c954a02686a | 108    | 18          | 16.67% |
+| d20b021d3efdf267a402c402a48ea64b | 86     | 14          | 16.28% |
+| bbad7e518d7af88a0897397ffdca1979 | 68     | 11          | 16.18% |
+| b17b679f4f5ce2e03ce6968c62648246 | 50     | 8           | 16.00% |
+| 0b35c634521043bf4b47e21547b99ab5 | 50     | 8           | 16.00% |
+| 05f51e13da97139648b8125c31e5f51b | 57     | 9           | 15.79% |
+| e5a3438891c0bfdb9394643f95273d8e | 216    | 34          | 15.74% |
+| 2a261b5b644fa05f4f2700eb93544f2c | 51     | 8           | 15.69% |
+| cd68562d3f44870c08922d380acae552 | 122    | 19          | 15.57% |
+| 2c9e548be18521d1c43cde1c582c6de8 | 124    | 19          | 15.32% |
+
+**Q3b. Sellers with the Most Late Orders (At Least 50 Orders)**
+
+| Seller ID                        | Orders | Late Orders | Late % |
+| -------------------------------- | ------ | ----------- | ------ |
+| 4a3ca9315b744ce9f8e9374361493884 | 1,772  | 172         | 9.71%  |
+| 1f50f920176fa81dab994f9023523100 | 1,399  | 124         | 8.86%  |
+| 4869f7a5dfa277a7dca6462dcf3b52b2 | 1,124  | 118         | 10.50% |
+| ea8482cd71df3c1969d7b9473ff13abc | 1,132  | 96          | 8.48%  |
+| 6560211a19b47992c3666cc44a7e94c0 | 1,819  | 96          | 5.28%  |
+| 7c67e1448b00f6e969d365cea6b010ab | 973    | 89          | 9.15%  |
+| da8622b14eb17ae2831f4ac5b9dab84a | 1,311  | 87          | 6.64%  |
+| cc419e0650a3c5ba77189a1882b7556a | 1,651  | 87          | 5.27%  |
+| 8b321bb669392f5163d04c59e235e066 | 930    | 81          | 8.71%  |
+| 955fee9216a65b617aa5c0531780ce60 | 1,261  | 77          | 6.11%  |
+| 06a2c3af7b3aee5d69171b0e14f0ee87 | 389    | 74          | 19.02% |
+| 1025f0e2d44d7041d6cf58b6550e0bfa | 910    | 72          | 7.91%  |
+| 7d13fca15225358621be4086e1eb0964 | 558    | 64          | 11.47% |
+| 620c87c171fb2a6dd6e8bb4dec959fc6 | 722    | 63          | 8.73%  |
+| 7a67c85e85bb2ce8582c35f2203ad736 | 1,145  | 60          | 5.24%  |
+| 3d871de0142ce09b7081e2b9d1733cb1 | 1,064  | 58          | 5.45%  |
+| fa1c13f2614d7b5c4749cbc52fecda94 | 578    | 53          | 9.17%  |
+| 8160255418d5aaa7dbdc9f4c64ebda44 | 380    | 52          | 13.68% |
+| 391fc6631aebcf3004804e51b40bcf1e | 521    | 45          | 8.64%  |
+| 1835b56ce799e6a4dc4eddc053f04066 | 417    | 43          | 10.31% |
+
+**Q3c. Sellers Below the Ranking Threshold**
+
+| Metric                  | Value  |
+| ----------------------- | ------ |
+| Sellers Below 50 Orders | 2,545  |
+| Seller-Order Pairs      | 23,832 |
+
+**Q3d. Categories Ranked by Late Rate (At Least 100 Orders)**
+
+| Category                                | Orders | Late Orders | Late % |
+| --------------------------------------- | ------ | ----------- | ------ |
+| audio                                   | 348    | 41          | 11.78% |
+| home_confort                            | 392    | 37          | 9.44%  |
+| fashion_underwear_beach                 | 117    | 11          | 9.40%  |
+| books_technical                         | 256    | 21          | 8.20%  |
+| office_furniture                        | 1,254  | 101         | 8.05%  |
+| baby                                    | 2,809  | 226         | 8.05%  |
+| christmas_supplies                      | 125    | 10          | 8.00%  |
+| electronics                             | 2,517  | 192         | 7.63%  |
+| musical_instruments                     | 611    | 46          | 7.53%  |
+| health_beauty                           | 8,647  | 649         | 7.51%  |
+| furniture_living_room                   | 414    | 31          | 7.49%  |
+| bed_bath_table                          | 9,272  | 689         | 7.43%  |
+| watches_gifts                           | 5,493  | 406         | 7.39%  |
+| construction_tools_construction         | 736    | 54          | 7.34%  |
+| auto                                    | 3,809  | 278         | 7.30%  |
+| furniture_decor                         | 6,307  | 449         | 7.12%  |
+| telephony                               | 4,093  | 291         | 7.11%  |
+| food                                    | 441    | 31          | 7.03%  |
+| industry_commerce_and_business          | 231    | 16          | 6.93%  |
+| construction_tools_lights               | 242    | 16          | 6.61%  |
+| sports_leisure                          | 7,529  | 495         | 6.57%  |
+| perfumery                               | 3,086  | 202         | 6.55%  |
+| stationery                              | 2,264  | 148         | 6.54%  |
+| garden_tools                            | 3,448  | 225         | 6.53%  |
+| books_general_interest                  | 495    | 32          | 6.46%  |
+| toys                                    | 3,803  | 243         | 6.39%  |
+| computers_accessories                   | 6,529  | 417         | 6.39%  |
+| home_appliances_2                       | 227    | 14          | 6.17%  |
+| art                                     | 195    | 12          | 6.15%  |
+| consoles_games                          | 1,018  | 62          | 6.09%  |
+| home_construction                       | 483    | 29          | 6.00%  |
+| cool_stuff                              | 3,559  | 210         | 5.90%  |
+| computers                               | 177    | 10          | 5.65%  |
+| fashion_bags_accessories                | 1,820  | 102         | 5.60%  |
+| housewares                              | 5,743  | 308         | 5.36%  |
+| costruction_tools_garden                | 190    | 10          | 5.26%  |
+| drinks                                  | 287    | 15          | 5.23%  |
+| pet_shop                                | 1,688  | 86          | 5.09%  |
+| small_appliances                        | 609    | 29          | 4.76%  |
+| fixed_telephony                         | 212    | 10          | 4.72%  |
+| fashion_male_clothing                   | 106    | 5           | 4.72%  |
+| fashion_shoes                           | 235    | 11          | 4.68%  |
+| kitchen_dining_laundry_garden_furniture | 241    | 11          | 4.56%  |
+| home_appliances                         | 747    | 33          | 4.42%  |
+| signaling_and_security                  | 138    | 6           | 4.35%  |
+| luggage_accessories                     | 1,019  | 44          | 4.32%  |
+| air_conditioning                        | 246    | 10          | 4.07%  |
+| market_place                            | 274    | 11          | 4.01%  |
+| agro_industry_and_commerce              | 177    | 7           | 3.95%  |
+| food_drink                              | 221    | 8           | 3.62%  |
+| construction_tools_safety               | 159    | 4           | 2.52%  |
+
+**Q3e. Uncategorized Orders**
+
+| Category      | Orders | Late Orders | Late % |
+| ------------- | ------ | ----------- | ------ |
+| Uncategorized | 1,392  | 101         | 7.26%  |
+
+# **Q4. Customer Review Analysis**
+
+**Q4a. Review Score: Late vs On-Time Orders**
+
+| Delivery Status | Reviewed Orders | Avg. Review Score | Scores 1 or 2 (%) |
+| --------------- | --------------- | ----------------- | ----------------- |
+| On Time         | 89,443          | 4.29              | 9.27%             |
+| Late            | 6,381           | 2.27              | 62.40%            |
+
+**Q4b. Review Score by Delivery Delay**
+
+| Delay Group            | Reviewed Orders | Avg. Review Score |
+| ---------------------- | --------------- | ----------------- |
+| 1. On Time or Early    | 89,443          | 4.29              |
+| 2. 1 to 3 Days Late    | 1,852           | 3.29              |
+| 3. 4 to 7 Days Late    | 1,748           | 2.10              |
+| 4. 8 or More Days Late | 2,781           | 1.70              |
+
+**Q4c. Review Coverage**
+
+| Metric           | Orders |
+| ---------------- | ------ |
+| Delivered Orders | 96,470 |
+| With Review      | 95,824 |
+| Without Review   | 646    |
+
+# **Q5. Monthly Delivery Performance**
+
+**Q5a. Late Rate by Purchase Month (January 2017 Onward)**
+
+| Month   | Orders | Late Orders | Late % |
+| ------- | ------ | ----------- | ------ |
+| 2017-01 | 750    | 22          | 2.93%  |
+| 2017-02 | 1,653  | 49          | 2.96%  |
+| 2017-03 | 2,546  | 116         | 4.56%  |
+| 2017-04 | 2,303  | 151         | 6.56%  |
+| 2017-05 | 3,545  | 106         | 2.99%  |
+| 2017-06 | 3,135  | 95          | 3.03%  |
+| 2017-07 | 3,872  | 108         | 2.79%  |
+| 2017-08 | 4,193  | 122         | 2.91%  |
+| 2017-09 | 4,150  | 182         | 4.39%  |
+| 2017-10 | 4,478  | 187         | 4.18%  |
+| 2017-11 | 7,288  | 904         | 12.40% |
+| 2017-12 | 5,513  | 411         | 7.46%  |
+| 2018-01 | 7,069  | 403         | 5.70%  |
+| 2018-02 | 6,555  | 926         | 14.13% |
+| 2018-03 | 7,003  | 1,328       | 18.96% |
+| 2018-04 | 6,798  | 306         | 4.50%  |
+| 2018-05 | 6,749  | 443         | 6.56%  |
+| 2018-06 | 6,096  | 71          | 1.16%  |
+| 2018-07 | 6,156  | 208         | 3.38%  |
+| 2018-08 | 6,351  | 393         | 6.19%  |
+
+**Q5b. Orders Not Delivered per Month**
+
+| Month   | All Orders | Delivered Orders | Not Delivered % |
+| ------- | ---------- | ---------------- | --------------- |
+| 2017-01 | 800        | 750              | 6.25%           |
+| 2017-02 | 1,780      | 1,653            | 7.13%           |
+| 2017-03 | 2,682      | 2,546            | 5.07%           |
+| 2017-04 | 2,404      | 2,303            | 4.20%           |
+| 2017-05 | 3,700      | 3,546            | 4.16%           |
+| 2017-06 | 3,245      | 3,135            | 3.39%           |
+| 2017-07 | 4,026      | 3,872            | 3.83%           |
+| 2017-08 | 4,331      | 4,193            | 3.19%           |
+| 2017-09 | 4,285      | 4,150            | 3.15%           |
+| 2017-10 | 4,631      | 4,478            | 3.30%           |
+| 2017-11 | 7,544      | 7,289            | 3.38%           |
+| 2017-12 | 5,673      | 5,513            | 2.82%           |
+| 2018-01 | 7,269      | 7,069            | 2.75%           |
+| 2018-02 | 6,728      | 6,555            | 2.57%           |
+| 2018-03 | 7,211      | 7,003            | 2.88%           |
+| 2018-04 | 6,939      | 6,798            | 2.03%           |
+| 2018-05 | 6,873      | 6,749            | 1.80%           |
+| 2018-06 | 6,167      | 6,099            | 1.10%           |
+| 2018-07 | 6,292      | 6,159            | 2.11%           |
+| 2018-08 | 6,512      | 6,351            | 2.47%           |
+| 2018-09 | 16         | 0                | 100.00%         |
+| 2018-10 | 4          | 0                | 100.00%         |
