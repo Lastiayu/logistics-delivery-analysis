@@ -1,0 +1,13 @@
+# Local databases and raw data
+*.db
+*.sqlite
+*.csv
+data/
+
+# Exception: small result files that belong in the repo
+!data_notes/*.csv
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
