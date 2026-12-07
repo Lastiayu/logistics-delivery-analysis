@@ -6,6 +6,7 @@ data/
 
 # Exception: small result files that belong in the repo
 !data_notes/*.csv
+status
 
 # Python
 .venv/
