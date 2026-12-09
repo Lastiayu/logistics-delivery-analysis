@@ -1,5 +1,5 @@
 
-# Recommendations (Draft)
+# Recommendations
 
 These recommendations are based on the results in `findings_draft.md` and the dashboard. They show which problems should be checked first and what needs to be watched over time.
 
